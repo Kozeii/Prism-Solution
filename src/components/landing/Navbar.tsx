@@ -44,9 +44,9 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 text-white transition-colors duration-300 ${
+      className={`fixed inset-x-0 top-0 z-50 text-warm-white transition-colors duration-300 ${
         isScrolled
-          ? "bg-midnight-navy shadow-lg shadow-black/10"
+          ? "bg-charcoal shadow-lg shadow-black/10"
           : "bg-transparent"
       }`}
     >
@@ -54,14 +54,14 @@ export default function Navbar() {
         <a
           href="#home"
           aria-label="Prism Solution home"
-          className="flex shrink-0 items-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan"
+          className="flex shrink-0 items-center rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold"
           onClick={closeMenu}
         >
           <Image
-            src="/images/branding/prism-logo.png"
-            alt="Prism Solution"
-            width={144}
-            height={48}
+            src="/images/branding/prism-logo-light.png"
+            alt="PRISM SOLUTION"
+            width={1938}
+            height={367}
             priority
             className="h-12 w-auto shrink-0"
           />
@@ -75,14 +75,14 @@ export default function Navbar() {
             <a
               key={link.label}
               href={link.href}
-              className="rounded-sm text-sm font-medium text-white/85 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan"
+              className="rounded-sm text-sm font-medium text-warm-white/85 transition-colors hover:text-warm-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold"
             >
               {link.label}
             </a>
           ))}
           <a
             href="#contact"
-            className="rounded-md bg-prism-violet px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-prism-violet/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan"
+            className="rounded-md bg-burnt-orange px-5 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-amber-gold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold"
           >
             Start a Project
           </a>
@@ -91,7 +91,7 @@ export default function Navbar() {
         <button
           ref={menuButtonRef}
           type="button"
-          className="flex h-11 w-11 items-center justify-center rounded-md text-white transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric-cyan md:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-md text-warm-white transition-colors hover:bg-warm-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold md:hidden"
           aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={isMenuOpen}
           aria-controls="mobile-navigation"
@@ -118,7 +118,7 @@ export default function Navbar() {
       <nav
         id="mobile-navigation"
         aria-label="Mobile navigation"
-        className={`absolute inset-x-0 top-full border-t border-white/10 bg-midnight-navy px-6 pb-6 pt-3 shadow-xl md:hidden ${
+        className={`absolute inset-x-0 top-full border-t border-warm-white/10 bg-charcoal px-6 pb-6 pt-3 shadow-xl md:hidden ${
           isMenuOpen ? "block" : "hidden"
         }`}
       >
@@ -128,7 +128,7 @@ export default function Navbar() {
               key={link.label}
               href={link.href}
               onClick={closeMenu}
-              className="rounded-sm py-3 text-sm font-medium text-white/85 transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-electric-cyan"
+              className="rounded-sm py-3 text-sm font-medium text-warm-white/85 transition-colors hover:text-warm-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold"
             >
               {link.label}
             </a>
@@ -136,7 +136,7 @@ export default function Navbar() {
           <a
             href="#contact"
             onClick={closeMenu}
-            className="mt-3 inline-flex min-h-11 items-center justify-center rounded-md bg-prism-violet px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-prism-violet/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan"
+            className="mt-3 inline-flex min-h-11 items-center justify-center rounded-md bg-burnt-orange px-5 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-amber-gold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold"
           >
             Start a Project
           </a>

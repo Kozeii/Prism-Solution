@@ -1,33 +1,33 @@
 @import "tailwindcss";
 
 :root {
-  --midnight-navy: #101522;
-  --dark-surface: #171e2e;
-  --soft-white: #f6f7fb;
-  --prism-violet: #7657f6;
-  --electric-cyan: #39bfea;
-  --slate-gray: #64748b;
-  --slate-gray-on-light: #5b6578;
-  --slate-gray-on-dark: #94a3b8;
-  --prism-violet-on-light: #6848e8;
-  --light-border: #e5e7eb;
+  --burnt-orange: #e87524;
+  --amber-gold: #f5b544;
+  --charcoal: #202020;
+  --warm-white: #faf8f4;
+  --muted-on-light: #5f5a53;
+  --muted-on-dark: #d8d2c8;
+  --light-border: #ddd6ca;
 
-  --background: var(--soft-white);
-  --foreground: var(--midnight-navy);
-  --muted-foreground: var(--slate-gray-on-light);
+  --background: var(--warm-white);
+  --foreground: var(--charcoal);
+  --muted-foreground: var(--muted-on-light);
   --border: var(--light-border);
+  --surface-dark: var(--charcoal);
+  --surface-light: var(--warm-white);
+  --brand-primary: var(--burnt-orange);
+  --brand-accent: var(--amber-gold);
+  --text-on-dark: var(--warm-white);
+  --text-on-brand: var(--charcoal);
 }
 
 @theme inline {
-  --color-midnight-navy: var(--midnight-navy);
-  --color-dark-surface: var(--dark-surface);
-  --color-soft-white: var(--soft-white);
-  --color-prism-violet: var(--prism-violet);
-  --color-prism-violet-on-light: var(--prism-violet-on-light);
-  --color-electric-cyan: var(--electric-cyan);
-  --color-slate-gray: var(--slate-gray);
-  --color-slate-gray-on-light: var(--slate-gray-on-light);
-  --color-slate-gray-on-dark: var(--slate-gray-on-dark);
+  --color-burnt-orange: var(--burnt-orange);
+  --color-amber-gold: var(--amber-gold);
+  --color-charcoal: var(--charcoal);
+  --color-warm-white: var(--warm-white);
+  --color-muted-on-light: var(--muted-on-light);
+  --color-muted-on-dark: var(--muted-on-dark);
   --color-light-border: var(--light-border);
   --color-background: var(--background);
   --color-foreground: var(--foreground);

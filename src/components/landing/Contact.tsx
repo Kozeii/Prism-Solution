@@ -179,7 +179,7 @@ export default function Contact() {
   };
 
   const inputClasses =
-    "mt-2 min-h-12 w-full rounded-lg border border-white/15 bg-midnight-navy/70 px-4 py-3 text-sm text-white placeholder:text-white/45 focus:border-electric-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-electric-cyan/70";
+    "mt-2 min-h-12 w-full rounded-lg border border-warm-white/15 bg-charcoal/70 px-4 py-3 text-sm text-warm-white placeholder:text-warm-white/45 focus:border-amber-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-gold/70";
   const hasError = (field: InquiryField) => Boolean(errors[field]);
   const describedBy = (field: InquiryField) =>
     errors[field] ? `${fieldIds[field]}-error` : undefined;
@@ -188,40 +188,40 @@ export default function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="bg-midnight-navy py-20 text-white sm:py-24 lg:py-28"
+      className="bg-charcoal py-20 text-warm-white sm:py-24 lg:py-28"
     >
       <div className="mx-auto grid max-w-7xl gap-12 px-6 sm:px-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16 lg:px-12">
         <div className="max-w-xl">
-          <p className="text-xs font-semibold tracking-[0.2em] text-electric-cyan sm:text-sm">
+          <p className="text-xs font-semibold tracking-[0.2em] text-amber-gold sm:text-sm">
             GET IN TOUCH
           </p>
           <h2
             id="contact-heading"
-            className="mt-5 font-heading text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl"
+            className="mt-5 font-heading text-4xl font-semibold leading-tight tracking-tight text-warm-white sm:text-5xl"
           >
             Let&apos;s Build Something Meaningful Together.
           </h2>
-          <p className="mt-6 text-base leading-7 text-white/75 sm:text-lg sm:leading-8">
+          <p className="mt-6 text-base leading-7 text-warm-white/75 sm:text-lg sm:leading-8">
             Have an idea, a business challenge, or a project in mind? Let&apos;s
             explore how the right digital solution can help move your business
             forward.
           </p>
 
-          <div className="mt-9 rounded-2xl border border-white/10 bg-white/5 p-5 sm:p-6">
+          <div className="mt-9 rounded-2xl border border-warm-white/10 bg-warm-white/5 p-5 sm:p-6">
             <div className="flex items-start gap-4">
-              <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-prism-violet/20 text-electric-cyan">
+              <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-burnt-orange/20 text-amber-gold">
                 <Mail aria-hidden="true" className="h-5 w-5" />
               </span>
               <div className="min-w-0">
-                <p className="font-heading text-lg font-semibold text-white">
+                <p className="font-heading text-lg font-semibold text-warm-white">
                   Email Us
                 </p>
-                <p className="mt-1 text-sm text-white/65">
+                <p className="mt-1 text-sm text-warm-white/65">
                   Project Inquiries
                 </p>
                 <a
                   href={businessEmailLink}
-                  className="mt-3 inline-block break-all text-sm font-medium text-electric-cyan underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan sm:text-base"
+                  className="mt-3 inline-block break-all text-sm font-medium text-amber-gold underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold sm:text-base"
                 >
                   {businessEmail}
                 </a>
@@ -230,12 +230,12 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="rounded-2xl border border-white/10 bg-dark-surface p-5 shadow-2xl shadow-black/15 sm:p-7 lg:p-8">
+        <div className="rounded-2xl border border-warm-white/10 bg-charcoal p-5 shadow-2xl shadow-black/15 sm:p-7 lg:p-8">
           <div className="mb-7">
-            <h3 className="font-heading text-2xl font-semibold text-white">
+            <h3 className="font-heading text-2xl font-semibold text-warm-white">
               Project Inquiry
             </h3>
-            <p className="mt-2 text-sm leading-6 text-white/65">
+            <p className="mt-2 text-sm leading-6 text-warm-white/65">
               Share a few details about your project so our team can follow up.
             </p>
           </div>
@@ -268,7 +268,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor={fieldIds.fullName}
-                  className="text-sm font-medium text-white"
+                  className="text-sm font-medium text-warm-white"
                 >
                   Full Name <span aria-hidden="true">*</span>
                   <span className="sr-only"> required</span>
@@ -298,7 +298,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor={fieldIds.email}
-                  className="text-sm font-medium text-white"
+                  className="text-sm font-medium text-warm-white"
                 >
                   Email Address <span aria-hidden="true">*</span>
                   <span className="sr-only"> required</span>
@@ -330,10 +330,10 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor={fieldIds.companyName}
-                  className="text-sm font-medium text-white"
+                  className="text-sm font-medium text-warm-white"
                 >
                   Company / Business Name{" "}
-                  <span className="text-white/55">(optional)</span>
+                  <span className="text-warm-white/55">(optional)</span>
                 </label>
                 <input
                   id={fieldIds.companyName}
@@ -353,7 +353,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor={fieldIds.service}
-                  className="text-sm font-medium text-white"
+                  className="text-sm font-medium text-warm-white"
                 >
                   Service Interested In <span aria-hidden="true">*</span>
                   <span className="sr-only"> required</span>
@@ -375,7 +375,7 @@ export default function Contact() {
                     Select a service
                   </option>
                   {serviceOptions.map((service) => (
-                    <option key={service} value={service} className="bg-midnight-navy">
+                    <option key={service} value={service} className="bg-charcoal">
                       {service}
                     </option>
                   ))}
@@ -390,10 +390,10 @@ export default function Contact() {
             <div>
               <label
                 htmlFor={fieldIds.budget}
-                className="text-sm font-medium text-white"
+                className="text-sm font-medium text-warm-white"
               >
                 Project Budget{" "}
-                <span className="text-white/55">(optional)</span>
+                <span className="text-warm-white/55">(optional)</span>
               </label>
               <select
                 id={fieldIds.budget}
@@ -405,11 +405,11 @@ export default function Contact() {
                 }
                 className={`${inputClasses} appearance-none`}
               >
-                <option value="" className="bg-midnight-navy">
+                <option value="" className="bg-charcoal">
                   Select an optional range
                 </option>
                 {budgetOptions.map((budget) => (
-                  <option key={budget} value={budget} className="bg-midnight-navy">
+                  <option key={budget} value={budget} className="bg-charcoal">
                     {budget}
                   </option>
                 ))}
@@ -419,7 +419,7 @@ export default function Contact() {
             <div>
               <label
                 htmlFor={fieldIds.projectDetails}
-                className="text-sm font-medium text-white"
+                className="text-sm font-medium text-warm-white"
               >
                 Project Details <span aria-hidden="true">*</span>
                 <span className="sr-only"> required</span>
@@ -448,7 +448,7 @@ export default function Contact() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-prism-violet px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-prism-violet/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-burnt-orange px-6 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-amber-gold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold disabled:cursor-not-allowed disabled:opacity-70 sm:w-auto"
             >
               {isSubmitting ? "Sending Inquiry..." : "Send Project Inquiry"}
               <Send aria-hidden="true" className="h-4 w-4" />
@@ -470,14 +470,14 @@ export default function Contact() {
                 role="alert"
                 aria-live="assertive"
                 aria-atomic="true"
-                className="rounded-xl border border-red-300/30 bg-red-950/30 p-4 text-sm leading-6 text-white/90"
+                className="rounded-xl border border-red-300/30 bg-red-950/30 p-4 text-sm leading-6 text-warm-white/90"
               >
                 <p>{feedback.message}</p>
                 <p className="mt-2">
                   You can also email us directly at{" "}
                   <a
                     href={businessEmailLink}
-                    className="font-semibold text-electric-cyan underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan"
+                    className="font-semibold text-amber-gold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-gold"
                   >
                     {businessEmail}
                   </a>

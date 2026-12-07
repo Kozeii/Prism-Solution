@@ -119,15 +119,15 @@ function ProjectCard({
         type="button"
         aria-haspopup="dialog"
         onClick={() => onOpen(project)}
-        className="group flex h-full w-full flex-col overflow-hidden rounded-2xl border border-light-border bg-white text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-prism-violet/30 hover:shadow-xl hover:shadow-midnight-navy/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-prism-violet"
+        className="group flex h-full w-full flex-col overflow-hidden rounded-2xl border border-light-border bg-warm-white text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-burnt-orange/40 hover:shadow-xl hover:shadow-charcoal/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-burnt-orange"
       >
-        <span className="relative block aspect-[16/10] w-full overflow-hidden bg-midnight-navy">
+        <span className="relative block aspect-[16/10] w-full overflow-hidden bg-charcoal">
           {coverUnavailable ? (
             <span
               aria-hidden="true"
-              className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-midnight-navy to-dark-surface text-white/65"
+              className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-gradient-to-br from-charcoal to-charcoal/90 text-warm-white/65"
             >
-              <ImageOff className="h-8 w-8 text-electric-cyan" />
+              <ImageOff className="h-8 w-8 text-amber-gold" />
               <span className="text-sm">Preview image unavailable</span>
             </span>
           ) : (
@@ -140,22 +140,22 @@ function ProjectCard({
               onError={() => setCoverUnavailable(true)}
             />
           )}
-          <span className="absolute left-4 top-4 rounded-full border border-white/20 bg-midnight-navy/80 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
+          <span className="absolute left-4 top-4 rounded-full border border-warm-white/20 bg-charcoal/80 px-3 py-1 text-xs font-medium text-warm-white backdrop-blur-sm">
             Website Concept
           </span>
         </span>
         <span className="flex flex-1 flex-col p-5 sm:p-6">
-          <span className="text-sm text-slate-gray-on-light">
+          <span className="text-sm text-muted-on-light">
             {project.category}
           </span>
           <span
             role="heading"
             aria-level={3}
-            className="mt-2 font-heading text-xl font-semibold leading-snug text-midnight-navy"
+            className="mt-2 font-heading text-xl font-semibold leading-snug text-charcoal"
           >
             {project.name}
           </span>
-          <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-prism-violet-on-light transition-colors group-hover:text-midnight-navy">
+          <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-burnt-orange transition-colors group-hover:text-charcoal">
             View project details
             <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
           </span>
@@ -246,17 +246,17 @@ export default function Projects() {
     <section
       id="projects"
       aria-labelledby="projects-heading"
-      className="bg-soft-white py-20 sm:py-24 lg:py-28"
+      className="bg-warm-white py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
         <div className="mx-auto max-w-3xl text-center">
           <h2
             id="projects-heading"
-            className="font-heading text-3xl font-semibold tracking-tight text-midnight-navy sm:text-4xl lg:text-5xl"
+            className="font-heading text-3xl font-semibold tracking-tight text-charcoal sm:text-4xl lg:text-5xl"
           >
             Selected Website Concepts
           </h2>
-          <p className="mt-5 text-base leading-7 text-slate-gray-on-light sm:text-lg sm:leading-8">
+          <p className="mt-5 text-base leading-7 text-muted-on-light sm:text-lg sm:leading-8">
             Explore selected website concepts developed to demonstrate how
             thoughtful design and modern web technologies can present
             businesses professionally online.
@@ -293,22 +293,22 @@ export default function Projects() {
         onClick={(event) => {
           if (event.target === event.currentTarget) closeProject();
         }}
-        className="m-auto max-h-[calc(100dvh-1rem)] w-[calc(100%-1rem)] max-w-6xl overflow-y-auto rounded-2xl border-0 bg-soft-white p-0 text-midnight-navy shadow-2xl backdrop:bg-midnight-navy/75 backdrop:backdrop-blur-sm"
+        className="m-auto max-h-[calc(100dvh-1rem)] w-[calc(100%-1rem)] max-w-6xl overflow-y-auto rounded-2xl border-0 bg-warm-white p-0 text-charcoal shadow-2xl backdrop:bg-charcoal/75 backdrop:backdrop-blur-sm"
       >
         {activeProject && (
           <>
-            <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-light-border bg-soft-white/95 p-5 backdrop-blur sm:p-7">
+            <header className="sticky top-0 z-10 flex items-start justify-between gap-4 border-b border-light-border bg-warm-white/95 p-5 backdrop-blur sm:p-7">
               <div className="min-w-0">
-                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-slate-gray-on-light sm:text-sm">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-on-light sm:text-sm">
                   {activeProject.category}
-                  <span aria-hidden="true" className="px-2 text-electric-cyan">
+                  <span aria-hidden="true" className="px-2 text-burnt-orange">
                     /
                   </span>
                   Website Concept
                 </p>
                 <h2
                   id="project-dialog-title"
-                  className="mt-2 font-heading text-2xl font-semibold leading-tight text-midnight-navy sm:text-3xl"
+                  className="mt-2 font-heading text-2xl font-semibold leading-tight text-charcoal sm:text-3xl"
                 >
                   {activeProject.name}
                 </h2>
@@ -318,7 +318,7 @@ export default function Projects() {
                 type="button"
                 aria-label="Close project details"
                 onClick={closeProject}
-                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-light-border bg-white text-midnight-navy transition-colors hover:border-prism-violet hover:text-prism-violet focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-prism-violet"
+                className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-light-border bg-warm-white text-charcoal transition-colors hover:border-burnt-orange hover:text-burnt-orange focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burnt-orange"
               >
                 <X aria-hidden="true" className="h-5 w-5" />
               </button>
@@ -331,7 +331,7 @@ export default function Projects() {
                 aria-label={`${activeProject.name} screenshots`}
                 className="min-w-0"
               >
-                <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-midnight-navy">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-charcoal">
                   {currentScreenshot ? (
                     <>
                       <Image
@@ -351,7 +351,7 @@ export default function Projects() {
                             type="button"
                             aria-label="Previous screenshot"
                             onClick={() => changeScreenshot(-1)}
-                            className="absolute left-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-midnight-navy/80 text-white backdrop-blur transition-colors hover:bg-prism-violet focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                            className="absolute left-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-charcoal/80 text-warm-white backdrop-blur transition-colors hover:bg-burnt-orange hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold"
                           >
                             <ArrowLeft
                               aria-hidden="true"
@@ -362,7 +362,7 @@ export default function Projects() {
                             type="button"
                             aria-label="Next screenshot"
                             onClick={() => changeScreenshot(1)}
-                            className="absolute right-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-midnight-navy/80 text-white backdrop-blur transition-colors hover:bg-prism-violet focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                            className="absolute right-3 top-1/2 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-charcoal/80 text-warm-white backdrop-blur transition-colors hover:bg-burnt-orange hover:text-charcoal focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-gold"
                           >
                             <ArrowRight
                               aria-hidden="true"
@@ -373,12 +373,12 @@ export default function Projects() {
                       )}
                     </>
                   ) : (
-                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 px-6 text-center text-white/70">
+                    <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 px-6 text-center text-warm-white/70">
                       <ImageOff
                         aria-hidden="true"
-                        className="h-9 w-9 text-electric-cyan"
+                        className="h-9 w-9 text-amber-gold"
                       />
-                      <p className="font-medium text-white">
+                      <p className="font-medium text-warm-white">
                         Screenshots are unavailable
                       </p>
                       <p className="text-sm">
@@ -393,7 +393,7 @@ export default function Projects() {
                     <div
                       aria-live="polite"
                       aria-atomic="true"
-                      className="mt-3 text-right text-sm font-medium text-slate-gray-on-light"
+                      className="mt-3 text-right text-sm font-medium text-muted-on-light"
                     >
                       {currentScreenshotIndex + 1} /{" "}
                       {availableScreenshots.length}
@@ -406,10 +406,10 @@ export default function Projects() {
                           aria-label={`Show screenshot ${index + 1}`}
                           aria-pressed={screenshot === currentScreenshot}
                           onClick={() => setSelectedScreenshot(screenshot)}
-                          className={`relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border-2 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-prism-violet sm:h-20 sm:w-32 ${
+                          className={`relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border-2 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-burnt-orange sm:h-20 sm:w-32 ${
                             screenshot === currentScreenshot
-                              ? "border-prism-violet"
-                              : "border-light-border hover:border-electric-cyan"
+                              ? "border-burnt-orange"
+                              : "border-light-border hover:border-amber-gold"
                           }`}
                         >
                           <Image
@@ -427,7 +427,7 @@ export default function Projects() {
                     </div>
                   </>
                 ) : (
-                  <p className="mt-3 text-sm text-slate-gray-on-light">
+                  <p className="mt-3 text-sm text-muted-on-light">
                     Screenshot slideshow unavailable.
                   </p>
                 )}
@@ -437,13 +437,13 @@ export default function Projects() {
                 <section aria-labelledby="project-overview-heading">
                   <h3
                     id="project-overview-heading"
-                    className="font-heading text-lg font-semibold text-midnight-navy"
+                    className="font-heading text-lg font-semibold text-charcoal"
                   >
                     Project overview
                   </h3>
                   <p
                     id="project-dialog-overview"
-                    className="mt-2 text-sm leading-6 text-slate-gray-on-light sm:text-base sm:leading-7"
+                    className="mt-2 text-sm leading-6 text-muted-on-light sm:text-base sm:leading-7"
                   >
                     {activeProject.overview}
                   </p>
@@ -455,7 +455,7 @@ export default function Projects() {
                 >
                   <h3
                     id="project-features-heading"
-                    className="font-heading text-lg font-semibold text-midnight-navy"
+                    className="font-heading text-lg font-semibold text-charcoal"
                   >
                     Key features
                   </h3>
@@ -463,11 +463,11 @@ export default function Projects() {
                     {activeProject.features.map((feature) => (
                       <li
                         key={feature}
-                        className="flex items-start gap-3 text-sm leading-6 text-slate-gray-on-light sm:text-base"
+                        className="flex items-start gap-3 text-sm leading-6 text-muted-on-light sm:text-base"
                       >
                         <Check
                           aria-hidden="true"
-                          className="mt-1 h-4 w-4 shrink-0 text-prism-violet"
+                          className="mt-1 h-4 w-4 shrink-0 text-burnt-orange"
                           strokeWidth={2.2}
                         />
                         <span>{feature}</span>
@@ -482,7 +482,7 @@ export default function Projects() {
                 >
                   <h3
                     id="project-technologies-heading"
-                    className="font-heading text-lg font-semibold text-midnight-navy"
+                    className="font-heading text-lg font-semibold text-charcoal"
                   >
                     Technologies
                   </h3>
@@ -490,7 +490,7 @@ export default function Projects() {
                     {technologies.map((technology) => (
                       <li
                         key={technology}
-                        className="rounded-full border border-light-border bg-white px-3 py-1.5 text-xs font-medium text-midnight-navy sm:text-sm"
+                        className="rounded-full border border-light-border bg-warm-white px-3 py-1.5 text-xs font-medium text-charcoal sm:text-sm"
                       >
                         {technology}
                       </li>
@@ -503,7 +503,7 @@ export default function Projects() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`View ${activeProject.name} live demo (opens in a new tab)`}
-                  className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 self-start rounded-md bg-prism-violet px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-prism-violet/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-electric-cyan"
+                  className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 self-start rounded-md bg-burnt-orange px-5 py-3 text-sm font-semibold text-charcoal transition-colors hover:bg-amber-gold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-charcoal"
                 >
                   View Live Demo
                   <ExternalLink aria-hidden="true" className="h-4 w-4" />
